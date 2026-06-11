@@ -1,4 +1,4 @@
-package com.example.event_manager
+package com.example.event_manager_new
 
 import io.flutter.embedding.android.FlutterActivity
 
